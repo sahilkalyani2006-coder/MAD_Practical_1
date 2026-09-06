@@ -1,10 +1,25 @@
-fun main()
-{
-    println("Enter a 2 numbers: ")
-    val n = readln().toInt()
-    val m = readln().toInt()
-    println(add(n,m))
+fun add(a: Int, b: Int) {
+    println("Addition = " + (a + b))
 }
-fun add(n: Int, m: Int): Int {
-    return n + m
+
+fun subtract(a: Int, b: Int) {
+    println("Subtraction = " + (a - b))
+}
+
+fun multiply(a: Int, b: Int) {
+    println("Multiplication = " + (a * b))
+}
+
+fun divide(a: Int, b: Int) {
+    println("Division = " + (a / b))
+}
+
+fun main() {
+    val a = readln().toInt()
+    val b = readln().toInt()
+
+    add(a, b)
+    subtract(a, b)
+    multiply(a, b)
+    divide(a, b)
 }

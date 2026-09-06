@@ -6,6 +6,8 @@ fun main()
     val k = 200
     var a : Double
     a = 2.4
+    var m : Float
+    m = 2.4008F
     var b : Char
     b = 'S'
     var c : String
@@ -19,4 +21,5 @@ fun main()
     println("b = " + b)
     println("c = " + c)
     println("d = " + d)
+    println("m = " + m)
 }
